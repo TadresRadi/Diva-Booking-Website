@@ -1,0 +1,109 @@
+html, body, #root {
+  height: 100%;
+  min-height: 100%;
+}
+
+/* خلفية الصفحة */
+.hotelFormBackground {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  width: 100vw;
+  background: #f6fafe;
+}
+
+.bgGlass {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  background-image: url('../../assets/natural.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  filter: blur(2px) brightness(0.94) saturate(110%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* الكارد */
+.hotelFormCard {
+  border: 2px solid #78c4dd;
+  background-color: rgba(255, 255, 255, 0.5); /* شفافية 50% */
+  border-radius: 24px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  z-index: 2;
+  padding: 1.5rem;
+}
+
+.hotelFormCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* العناوين */
+form label {
+  font-weight: 500;
+  color: #333;
+}
+
+/* الحقول */
+form input,
+form textarea,
+form select {
+  border: 1px solid #cbe9f3;
+  border-radius: 20px;
+  /* padding: 0.6rem 0.9rem; */
+  font-size: 14px;
+  height: 45px;
+  box-sizing: border-box;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+  border-color: #78c4dd;
+  box-shadow: 0 0 0 3px rgba(120, 196, 221, 0.2);
+  outline: none;
+}
+
+/* أزرار العد */
+.counter button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%; /* دائرة كاملة */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+  border: 1px solid #cbe9f3;
+  background-color: #f8f9fa;
+  color: #333;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.counter button:hover {
+  background-color: #e2e6ea;
+}
+
+/* زر الحفظ */
+.saveButton {
+  background: linear-gradient(135deg, #78c4dd, #4faec9);
+  color: white;
+  padding: 0.7rem 1.6rem;
+  border-radius: 12px;
+  font-weight: 600;
+  border: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.saveButton:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #4faec9, #78c4dd);
+}

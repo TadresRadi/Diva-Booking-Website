@@ -1,0 +1,21 @@
+export const facilityMap = {
+  restaurant: 1,
+  room_service: 2,
+  spa: 3,
+  fitness_centre: 4,
+  garden: 5,
+  terrace: 6,
+  non_smoking_rooms: 7,
+  airport_shuttle: 8,
+  family_rooms: 9,
+  free_wifi: 10,
+  air_conditioning: 11,
+  water_park: 12,
+  ev_charging: 13,
+  swimming_pool: 14,
+  beach: 15,
+  electric_kettle: 16,
+  tea_coffee_maker: 17,
+  dining_area: 18,
+  microwave: 19
+};

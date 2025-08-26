@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+.loginWrapper {
+  width: 100%;
+}
+
+.LoginContainer {
+  background: rgba(255, 255, 255, 0.2); /* خلفية شفافة */
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37); /* ظل ناعم */
+  backdrop-filter: blur(10px); /* تأثير زجاجي */
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 40px 30px;
+  transition: 0.3s ease;
+}
+
+.LoginContainer:hover {
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+.textCenter {
+  color: #ffffff;
+  margin-bottom: 30px;
+  font-weight: bold;
+  font-size: 1.8rem;
+  text-align: center;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.Loginbtn {
+  background-color: #02799b;
+  width: 50%;
+  border: none;
+  color: white;
+  margin-top: 15px;
+  height: 50px;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.Loginbtn:hover {
+  background-color: #035d74;
+  transform: scale(1.03);
+  cursor: pointer;
+}
+
+.body_like {
+  margin: 0;
+  padding: 0;
+  background-image: url('../../assets/natural.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.registerLink {
+  color: #02799b;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.registerLink:hover {
+  color: #2abee7;
+  text-decoration: none;
+  transition: 0.5s ease;
+}
+.customLabel input ~ label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.95rem;
+  color: #67bfd1;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+}
+
+.customLabel input:focus ~ label {
+  color: #aad4ff;
+  transition: 0.5s ease;
+}
